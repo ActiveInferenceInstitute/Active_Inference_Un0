@@ -1,6 +1,7 @@
 # Active_Inference_Un0
 
-This repository records its starting scope and public evidence in the [documentation hub](docs/README.md).
+This is a placeholder repository of the Active Inference Institute; its project scope has not been defined yet.
+It records its starting state and public evidence in the [documentation hub](docs/README.md).
 
 ## License
 
